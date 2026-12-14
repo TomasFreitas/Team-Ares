@@ -1,19 +1,20 @@
-# 🤖 Equipe Ares — Site Oficial
+<div align="center">
 
-> Site oficial da Equipe Ares de Robótica do IFPB Campus Cajazeiras, desenvolvido como projeto da disciplina de Engenharia de Software.
+# 🤖 Equipe Ares
 
----
+**Site oficial da equipe de robótica do IFPB Campus Cajazeiras.**
+
+[![Visitar site](https://img.shields.io/badge/▶_VISITAR_SITE-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/equipe-ares-robotica/)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/equipe-ares-robotica/)
+
+</div>
 
 ## 🎯 Objetivo
 
 Este repositório contém o código-fonte do site da **Equipe Ares**, time de robótica estudantil do Instituto Federal da Paraíba (IFPB), Campus Cajazeiras. O site apresenta a história, conquistas e integrantes da equipe, além de servir como vitrine para patrocinadores e parceiros.
-
----
-
-## 🌐 Acesso
-
-- **Site publicado (GitHub Pages):** _[link será adicionado após publicação]_
-- **Repositório:** _[link do repositório]_
 
 ---
 
@@ -73,10 +74,10 @@ ares-robotica/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/[seu-usuario]/[nome-do-repo].git
+git clone https://github.com/TomasFreitas/equipe-ares-robotica.git
 
 # Entre na pasta
-cd [nome-do-repo]
+cd equipe-ares-robotica
 
 # Abra no navegador (sem necessidade de servidor)
 open index.html
@@ -100,8 +101,6 @@ Este projeto segue o **GitHub Flow**:
 ## 📬 Contato
 
 **Equipe Ares — IFPB Campus Cajazeiras**  
-📧 tomassoaresdefreitas@gmail.com  
-📱 (84) 99618-3946
 
 ---
 
