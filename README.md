@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🤖 Equipe Ares
+# Equipe Ares
 
 **Site oficial da equipe de robótica do IFPB Campus Cajazeiras.**
 
-[![Visitar site](https://img.shields.io/badge/▶_VISITAR_SITE-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/Team-Ares/)
+[![Visitar site](https://img.shields.io/badge/VISITAR_SITE-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/Team-Ares/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
@@ -12,13 +12,13 @@
 
 </div>
 
-## 🎯 Objetivo
+## Objetivo
 
 Este repositório contém o código-fonte do site da **Equipe Ares**, time de robótica estudantil do Instituto Federal da Paraíba (IFPB), Campus Cajazeiras. O site apresenta a história, conquistas e integrantes da equipe, além de servir como vitrine para patrocinadores e parceiros.
 
 ---
 
-## 📄 Páginas
+## Páginas
 
 | Página | Descrição |
 |---|---|
@@ -29,7 +29,7 @@ Este repositório contém o código-fonte do site da **Equipe Ares**, time de ro
 
 ---
 
-## 👥 Contribuidores
+## Contribuidores
 
 | Nome | GitHub | Papel no Projeto |
 |---|---|---|
@@ -41,7 +41,7 @@ Este repositório contém o código-fonte do site da **Equipe Ares**, time de ro
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **HTML5** — estrutura semântica das páginas
 - **CSS3** — estilização, animações e layout responsivo (sem frameworks)
@@ -51,7 +51,7 @@ Este repositório contém o código-fonte do site da **Equipe Ares**, time de ro
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 ares-robotica/
@@ -70,7 +70,7 @@ ares-robotica/
 
 ---
 
-## 🚀 Como rodar localmente
+## Como rodar localmente
 
 ```bash
 # Clone o repositório
@@ -86,7 +86,7 @@ open index.html
 
 ---
 
-## ⚙️ Fluxo de Trabalho Git
+## Fluxo de Trabalho Git
 
 Este projeto segue o **GitHub Flow**:
 
@@ -98,12 +98,12 @@ Este projeto segue o **GitHub Flow**:
 
 ---
 
-## 📬 Contato
+## Contato
 
 **Equipe Ares — IFPB Campus Cajazeiras**  
 
 ---
 
 <p align="center">
-  Feito com ❤️ no interior do Nordeste 🇧🇷
+  Feito no interior do Nordeste
 </p>
