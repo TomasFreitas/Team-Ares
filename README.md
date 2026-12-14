@@ -4,11 +4,11 @@
 
 **Site oficial da equipe de robótica do IFPB Campus Cajazeiras.**
 
-[![Visitar site](https://img.shields.io/badge/▶_VISITAR_SITE-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/equipe-ares-robotica/)
+[![Visitar site](https://img.shields.io/badge/▶_VISITAR_SITE-no_navegador-eb559b?style=for-the-badge)](https://tomasfreitas.github.io/Team-Ares/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/equipe-ares-robotica/)
+[![Tela inicial](docs/screenshots/inicio.png)](https://tomasfreitas.github.io/Team-Ares/)
 
 </div>
 
@@ -74,10 +74,10 @@ ares-robotica/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/TomasFreitas/equipe-ares-robotica.git
+git clone https://github.com/TomasFreitas/Team-Ares.git
 
 # Entre na pasta
-cd equipe-ares-robotica
+cd Team-Ares
 
 # Abra no navegador (sem necessidade de servidor)
 open index.html
